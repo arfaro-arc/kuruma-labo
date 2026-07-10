@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://arfaro-arc.github.io/kuruma-labo/sitemap.xml
