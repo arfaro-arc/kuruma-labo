@@ -329,10 +329,19 @@ footer{padding:70px 0 42px}
 @media(max-width:600px){
   .hero{
     height:auto;min-height:0;
-    background:#14110C;
+    background:var(--bg);
     display:flex;flex-direction:column;
     padding:100px 20px 36px;
   }
+  .hero-eyebrow{color:var(--gold-d)}
+  .hero-eyebrow::before{background:var(--gold-d)}
+  .hero h1{color:var(--ink)}
+  .hero-sub{color:var(--grey)}
+  .hero-tel{color:var(--ink)}
+  .hero-tel small{color:var(--grey)}
+  .logo{color:var(--ink)}
+  .logo small{color:var(--gold-d)}
+  .ham span{background:var(--ink)}
   .hero::after{display:none}
   .hero-content{display:contents}
 
@@ -371,7 +380,7 @@ footer{padding:70px 0 42px}
 
 <nav id="nav">
   <div class="nav-in">
-    <a href="#top" class="logo">LABO<small>AUTO REPAIR &amp; DIAGNOSTICS — HACHIOJI</small></a>
+    <a href="#top" class="logo">LABO<small>輸入車整備・故障診断｜八王子</small></a>
     <button class="ham" id="ham" aria-label="メニュー"><span></span><span></span></button>
     <div class="nav-links" id="navLinks">
       <a href="#cars">対応車種</a>
@@ -396,15 +405,15 @@ footer{padding:70px 0 42px}
     <div class="slide"><img src="images/hero-landcruiser70.jpg" alt="トヨタ ランドクルーザー70"></div>
   </div>
   <div class="hero-content">
-    <p class="hero-eyebrow">HACHIOJI, TOKYO — AUTO REPAIR FACTORY</p>
+    <p class="hero-eyebrow">東京都八王子市の自動車整備工場</p>
     <h1>輸入車整備と故障診断に強い、<br>八王子の整備工場。</h1>
     <p class="hero-sub">車検・点検・オイル交換などの一般整備から、警告灯・電装トラブルの原因究明、輸入車・アメ車・スーパーカーの整備まで。国産車も、当然お任せください。追加作業は、確認なく進めることはありません。</p>
     <div class="hero-cta">
       <a href="#access" class="btn btn-solid">相談・見積りを依頼する <i>→</i></a>
-      <a href="tel:0426963713" class="hero-tel">042-696-3713<small>TEL</small></a>
+      <a href="tel:0426963713" class="hero-tel">042-696-3713<small>電話</small></a>
     </div>
   </div>
-  <div class="slide-label" id="slideLabel">NOW SHOWING<b>LEXUS NX</b></div>
+  <div class="slide-label" id="slideLabel">撮影車両<b>LEXUS NX</b></div>
   <div class="slide-dots" id="slideDots"></div>
 </header>
 
@@ -421,7 +430,7 @@ footer{padding:70px 0 42px}
   <div class="wrap">
     <div class="sec-head rv">
       <div>
-        <p class="eyebrow">Vehicles</p>
+        <p class="eyebrow">対応車種</p>
         <h2 class="sec-title">国産車から、アメ車まで。<br>本当に、全部診ています。</h2>
       </div>
       <p class="sec-side">「うちの車は診てもらえるかな」と迷ったら、まずご相談ください。掲載していないメーカー・車種も対応できることがほとんどです。</p>
@@ -430,7 +439,7 @@ footer{padding:70px 0 42px}
       <article class="car-card rv">
         <div class="car-img"><img src="images/cat-domestic.jpg" alt="トヨタ アルファード" loading="lazy"></div>
         <div class="car-body">
-          <span class="no">01 — DOMESTIC</span>
+          <span class="no">01｜国産車</span>
           <h3>国産車</h3>
           <p>トヨタ・日産・ホンダ・スズキ・ダイハツ・マツダ・スバル・三菱など全メーカー。軽自動車からミニバン、SUV、商用車まで。</p>
         </div>
@@ -438,7 +447,7 @@ footer{padding:70px 0 42px}
       <article class="car-card rv" style="transition-delay:.08s">
         <div class="car-img"><img src="images/cat-euro.jpg" alt="メルセデス・ベンツ CLS" loading="lazy"></div>
         <div class="car-body">
-          <span class="no">02 — EUROPEAN</span>
+          <span class="no">02｜欧州輸入車</span>
           <h3>欧州輸入車</h3>
           <p>メルセデス・ベンツ、BMW、アウディ、VW、プジョー、ルノー、フィアット、アルファロメオなど。独・仏・伊——欧州全域に対応します。</p>
         </div>
@@ -446,7 +455,7 @@ footer{padding:70px 0 42px}
       <article class="car-card rv" style="transition-delay:.16s">
         <div class="car-img"><img src="images/cat-american.jpg" alt="ダッジ・ラム" loading="lazy"></div>
         <div class="car-body">
-          <span class="no">03 — AMERICAN</span>
+          <span class="no">03｜アメ車</span>
           <h3>アメリカ車</h3>
           <p>シボレー、ダッジ、フォード、ジープ、キャデラックなど。ピックアップ・フルサイズSUV・バンまで。「診てくれる店がない」とお困りの方こそ。</p>
         </div>
@@ -454,7 +463,7 @@ footer{padding:70px 0 42px}
       <article class="car-card rv" style="transition-delay:.24s">
         <div class="car-img"><img src="images/cat-premium.jpg" alt="フェラーリのブレンボ・カーボンセラミックブレーキ" loading="lazy"></div>
         <div class="car-body">
-          <span class="no">04 — SUPER PREMIUM</span>
+          <span class="no">04｜スーパーカー・高級車</span>
           <h3>スーパー・プレミアム</h3>
           <p>フェラーリ、ロールスロイス、GT-Rなど。スーパーカー・輸入スポーツ・プレミアムカーの診断と整備にも対応できる設備と経験があります。</p>
         </div>
@@ -469,18 +478,18 @@ footer{padding:70px 0 42px}
   <div class="wrap">
     <div class="sec-head rv">
       <div>
-        <p class="eyebrow">Services</p>
+        <p class="eyebrow">整備メニュー</p>
         <h2 class="sec-title">整備メニュー</h2>
       </div>
       <p class="sec-side">日常のメンテナンスから、原因不明のトラブルまで。どこに頼めばいいか分からない症状こそ、LABOの出番です。</p>
     </div>
     <div class="menu-grid rv">
-      <div class="mn"><span class="no">MENU 01</span><h3>車検・法定点検</h3><p>国産車・輸入車ともに対応。事前見積りで、必要な整備と費用をご説明してから進めます。</p></div>
-      <div class="mn"><span class="no">MENU 02</span><h3>オイル・消耗品交換</h3><p>エンジンオイル、バッテリー、ワイパー、タイヤ交換など日常メンテナンス全般。輸入車の指定油脂にも対応。</p></div>
-      <div class="mn"><span class="no">MENU 03</span><h3>ブレーキ・足回り</h3><p>ブレーキパッド・ローター交換、サスペンション、リフトアップなど足回り整備。輸入車・アメ車の大径ブレーキもお任せを。</p></div>
-      <div class="mn"><span class="no">MENU 04</span><h3>警告灯・故障診断</h3><p>エンジンチェックランプ、ABS、エアバッグ——警告灯の原因を診断機とライブデータで特定します。</p></div>
-      <div class="mn"><span class="no">MENU 05</span><h3>電装トラブル</h3><p>パワーシート不動、電動系の不具合、バッテリー上がりの再発など、電気系の複合トラブルの切り分けが得意です。</p></div>
-      <div class="mn"><span class="no">MENU 06</span><h3>輸入車整備・パーツ調達</h3><p>輸入車特有の消耗・持病に対応。欧州サプライヤーからの直接調達ルートで、部品も適正価格でご用意します。</p></div>
+      <div class="mn"><span class="no">01</span><h3>車検・法定点検</h3><p>国産車・輸入車ともに対応。事前見積りで、必要な整備と費用をご説明してから進めます。</p></div>
+      <div class="mn"><span class="no">02</span><h3>オイル・消耗品交換</h3><p>エンジンオイル、バッテリー、ワイパー、タイヤ交換など日常メンテナンス全般。輸入車の指定油脂にも対応。</p></div>
+      <div class="mn"><span class="no">03</span><h3>ブレーキ・足回り</h3><p>ブレーキパッド・ローター交換、サスペンション、リフトアップなど足回り整備。輸入車・アメ車の大径ブレーキもお任せを。</p></div>
+      <div class="mn"><span class="no">04</span><h3>警告灯・故障診断</h3><p>エンジンチェックランプ、ABS、エアバッグ——警告灯の原因を診断機とライブデータで特定します。</p></div>
+      <div class="mn"><span class="no">05</span><h3>電装トラブル</h3><p>パワーシート不動、電動系の不具合、バッテリー上がりの再発など、電気系の複合トラブルの切り分けが得意です。</p></div>
+      <div class="mn"><span class="no">06</span><h3>輸入車整備・パーツ調達</h3><p>輸入車特有の消耗・持病に対応。欧州サプライヤーからの直接調達ルートで、部品も適正価格でご用意します。</p></div>
     </div>
   </div>
 </section>
@@ -490,7 +499,7 @@ footer{padding:70px 0 42px}
   <div class="wrap">
     <div class="sec-head rv">
       <div>
-        <p class="eyebrow">Price</p>
+        <p class="eyebrow">料金</p>
         <h2 class="sec-title">料金は、事前にご案内します。</h2>
       </div>
       <p class="sec-side">料金は作業内容・車種・状態により変動します。一般整備は目安を事前にご案内し、原因特定が必要な作業は診断後に正式なお見積りをご提示します。</p>
@@ -526,7 +535,7 @@ footer{padding:70px 0 42px}
   <div class="wrap">
     <div class="sec-head rv">
       <div>
-        <p class="eyebrow">Diagnostics</p>
+        <p class="eyebrow">診断力</p>
         <h2 class="sec-title">原因を見極めてから、<br>必要な整備へ。</h2>
       </div>
     </div>
@@ -538,8 +547,8 @@ footer{padding:70px 0 42px}
         <p style="margin-top:26px"><a href="blog/aston-martin-db9-engine-stall/" style="font-family:var(--mono);font-size:12.5px;letter-spacing:.06em;color:var(--gold-d);border-bottom:1px solid rgba(169,133,62,.4);padding-bottom:2px">▶ 診断事例：アストンマーティンDB9のエンスト症状を、8つの故障コードから追跡した記録 →</a></p>
       </div>
       <div class="dx-imgs rv" style="transition-delay:.1s">
-        <div class="di"><img src="images/work-lift.jpg" alt="リフトアップしたランドクルーザー70の整備" loading="lazy"><span>LAND CRUISER 70 — SUSPENSION</span></div>
-        <div class="di"><img src="images/work-suspension.jpg" alt="サスペンション交換作業" loading="lazy"><span>UNDERCARRIAGE WORK</span></div>
+        <div class="di"><img src="images/work-lift.jpg" alt="リフトアップしたランドクルーザー70の整備" loading="lazy"><span>ランクル70｜足回り</span></div>
+        <div class="di"><img src="images/work-suspension.jpg" alt="サスペンション交換作業" loading="lazy"><span>下回り整備</span></div>
         <div class="di"><img src="images/work-gtr.jpg" alt="日産GT-Rのコックピット" loading="lazy"><span>NISSAN GT-R (R35)</span></div>
       </div>
     </div>
@@ -551,7 +560,7 @@ footer{padding:70px 0 42px}
   <div class="wrap">
     <div class="sec-head rv">
       <div>
-        <p class="eyebrow">Works</p>
+        <p class="eyebrow">施工実績</p>
         <h2 class="sec-title">入庫実績</h2>
       </div>
       <p class="sec-side">すべて当店で実際にお預かりした車両です。最新の入庫情報はInstagramで発信しています。</p>
@@ -578,14 +587,14 @@ footer{padding:70px 0 42px}
 <section class="cta" id="contact">
   <img src="images/work-interior.jpg" alt="メルセデス・ベンツの運転席" loading="lazy">
   <div class="cta-in wrap">
-    <p class="eyebrow rv">Contact</p>
+    <p class="eyebrow rv">お問い合わせ</p>
     <h2 class="rv">「この症状、診てもらえる?」<br>から、どうぞ。</h2>
     <p class="rv">警告灯が点いた。異音がする。他店で断られた。車種を問わず、まずはお気軽にご相談ください。お電話・InstagramのDMで受け付けています。</p>
     <div class="cta-btns rv">
       <a href="tel:0426963713" class="btn btn-solid">電話で相談する <i>→</i></a>
-      <a href="https://www.instagram.com/kuruma_labo_inc" target="_blank" rel="noopener" class="btn btn-outline">INSTAGRAM DM</a>
+      <a href="https://www.instagram.com/kuruma_labo_inc" target="_blank" rel="noopener" class="btn btn-outline">InstagramでDM</a>
     </div>
-    <div class="cta-tel rv"><a href="tel:0426963713">042-696-3713</a><span>HACHIOJI, TOKYO</span></div>
+    <div class="cta-tel rv"><a href="tel:0426963713">042-696-3713</a><span>東京都八王子市</span></div>
   </div>
 </section>
 
@@ -594,24 +603,24 @@ footer{padding:70px 0 42px}
   <div class="wrap">
     <div class="sec-head rv">
       <div>
-        <p class="eyebrow">Access</p>
+        <p class="eyebrow">アクセス</p>
         <h2 class="sec-title">株式会社LABO</h2>
       </div>
     </div>
     <div class="access rv">
       <div class="acc-cell">
         <h3>店舗情報</h3>
-        <div class="acc-row"><span class="k">ADDRESS</span><span class="v">〒192-0012<br>東京都八王子市左入町356-1<br>YMオートヴィラ A106</span></div>
-        <div class="acc-row"><span class="k">TEL</span><span class="v"><a href="tel:0426963713">042-696-3713</a></span></div>
-        <div class="acc-row"><span class="k">HOURS</span><span class="v">営業時間・定休日は <a href="https://www.google.com/maps/search/?api=1&query=%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BELABO+%E5%85%AB%E7%8E%8B%E5%AD%90%E5%B8%82%E5%B7%A6%E5%85%A5%E7%94%BA" target="_blank" rel="noopener">Googleマップ</a> をご確認ください（常に最新の情報を掲載しています）</span></div>
+        <div class="acc-row"><span class="k">住所</span><span class="v">〒192-0012<br>東京都八王子市左入町356-1<br>YMオートヴィラ A106</span></div>
+        <div class="acc-row"><span class="k">電話</span><span class="v"><a href="tel:0426963713">042-696-3713</a></span></div>
+        <div class="acc-row"><span class="k">営業時間</span><span class="v">営業時間・定休日は <a href="https://www.google.com/maps/search/?api=1&query=%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BELABO+%E5%85%AB%E7%8E%8B%E5%AD%90%E5%B8%82%E5%B7%A6%E5%85%A5%E7%94%BA" target="_blank" rel="noopener">Googleマップ</a> をご確認ください（常に最新の情報を掲載しています）</span></div>
         <div class="acc-row"><span class="k">SNS</span><span class="v"><a href="https://www.instagram.com/kuruma_labo_inc" target="_blank" rel="noopener">Instagram @kuruma_labo_inc</a></span></div>
       </div>
       <div class="acc-cell">
         <h3>対応エリア・その他</h3>
-        <div class="acc-row"><span class="k">AREA</span><span class="v">八王子を拠点に、東京・多摩・神奈川エリア対応</span></div>
-        <div class="acc-row"><span class="k">MAP</span><span class="v"><a href="https://www.google.com/maps/search/?api=1&query=%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BELABO+%E5%85%AB%E7%8E%8B%E5%AD%90%E5%B8%82%E5%B7%A6%E5%85%A5%E7%94%BA" target="_blank" rel="noopener">Googleマップで経路を見る →</a></span></div>
-        <div class="acc-row"><span class="k">PARTS</span><span class="v">輸入車部品は欧州サプライヤーからの直接調達に対応</span></div>
-        <div class="acc-row"><span class="k">SALES</span><span class="v">中古車販売・買取のご相談も承ります</span></div>
+        <div class="acc-row"><span class="k">対応エリア</span><span class="v">八王子を拠点に、東京・多摩・神奈川エリア対応</span></div>
+        <div class="acc-row"><span class="k">地図</span><span class="v"><a href="https://www.google.com/maps/search/?api=1&query=%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BELABO+%E5%85%AB%E7%8E%8B%E5%AD%90%E5%B8%82%E5%B7%A6%E5%85%A5%E7%94%BA" target="_blank" rel="noopener">Googleマップで経路を見る →</a></span></div>
+        <div class="acc-row"><span class="k">部品調達</span><span class="v">輸入車部品は欧州サプライヤーからの直接調達に対応</span></div>
+        <div class="acc-row"><span class="k">販売・買取</span><span class="v">中古車販売・買取のご相談も承ります</span></div>
       </div>
     </div>
   </div>
@@ -623,11 +632,11 @@ footer{padding:70px 0 42px}
     <div class="foot-big" aria-hidden="true">LABO</div>
     <div class="foot-grid">
       <div class="foot-meta">
-        AUTO REPAIR &amp; DIAGNOSTICS — HACHIOJI, TOKYO<br>
-        <a href="https://www.instagram.com/kuruma_labo_inc" target="_blank" rel="noopener">INSTAGRAM</a> ／ TEL <a href="tel:0426963713">042-696-3713</a><br>
+        輸入車整備・故障診断｜東京都八王子市<br>
+        <a href="https://www.instagram.com/kuruma_labo_inc" target="_blank" rel="noopener">Instagram</a> ／ 電話 <a href="tel:0426963713">042-696-3713</a><br>
         © 株式会社LABO. All rights reserved.
       </div>
-      <a href="#top" class="to-top">BACK TO TOP</a>
+      <a href="#top" class="to-top">ページ上部へ</a>
     </div>
   </div>
 </footer>
@@ -691,7 +700,7 @@ document.querySelectorAll('.rv').forEach(el=>io.observe(el));
     slides[cur].classList.remove('on');dots[cur].classList.remove('on');
     cur=i%slides.length;
     slides[cur].classList.add('on');dots[cur].classList.add('on');
-    label.innerHTML=`NOW SHOWING<b>${names[cur]}</b>`;
+    label.innerHTML=`撮影車両<b>${names[cur]}</b>`;
   }
   function restart(){
     if(reduced)return;
