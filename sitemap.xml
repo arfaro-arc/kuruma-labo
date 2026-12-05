@@ -108,4 +108,28 @@
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
+  <url>
+    <loc>https://kuruma-labo.co.jp/blog/rolls-royce-cullinan-sos-call-battery-rear-air-damper/</loc>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://kuruma-labo.co.jp/blog/toyota-crown-wagon-gs130-24-month-inspection/</loc>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://kuruma-labo.co.jp/blog/toyota-crown-wagon-gs130-ac-compressor-replacement/</loc>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://kuruma-labo.co.jp/blog/toyota-crown-wagon-gs130-fan-clutch-replacement/</loc>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
 </urlset>
