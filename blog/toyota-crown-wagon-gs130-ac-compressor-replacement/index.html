@@ -17,6 +17,7 @@
     var p = {link_url: h, link_text: (a.textContent||'').trim().slice(0,50), page_path: location.pathname};
     if(h.indexOf('tel:') === 0) gtag('event', 'tel_click', p);
     else if(h.indexOf('lin.ee') !== -1 || h.indexOf('line.me') !== -1) gtag('event', 'line_click', p);
+    else if(h.indexOf('instagram.com') !== -1) gtag('event', 'instagram_click', p);
   });
 </script>
 <title>クラウンワゴン（GS130）のエアコンが効かない｜コンプレッサー交換とガス充填【八王子・多摩】</title>
