@@ -10,6 +10,14 @@
   function gtag(){dataLayer.push(arguments);}
   gtag('js', new Date());
   gtag('config', 'G-KLN8XT3KGH');
+  document.addEventListener('click', function(e){
+    var a = e.target.closest && e.target.closest('a[href]');
+    if(!a) return;
+    var h = a.getAttribute('href') || '';
+    var p = {link_url: h, link_text: (a.textContent||'').trim().slice(0,50), page_path: location.pathname};
+    if(h.indexOf('tel:') === 0) gtag('event', 'tel_click', p);
+    else if(h.indexOf('lin.ee') !== -1 || h.indexOf('line.me') !== -1) gtag('event', 'line_click', p);
+  });
 </script>
 <title>トヨタ クラウンワゴン（GS130）の24ヶ月点検｜旧車をこれからも元気に【八王子・多摩】</title>
 <meta name="description" content="トヨタ クラウンワゴン（GS130）の24ヶ月点検。エンジンオイルとエレメント、ヘッドカバーガスケット、スパークプラグとプラグホールガスケット、ワイパーブレード4本、助手席のパワーウィンドウモーターを交換しました。旧車の整備は八王子・多摩のLABOへ。">

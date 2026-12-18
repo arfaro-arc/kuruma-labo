@@ -10,6 +10,14 @@
   function gtag(){dataLayer.push(arguments);}
   gtag('js', new Date());
   gtag('config', 'G-KLN8XT3KGH');
+  document.addEventListener('click', function(e){
+    var a = e.target.closest && e.target.closest('a[href]');
+    if(!a) return;
+    var h = a.getAttribute('href') || '';
+    var p = {link_url: h, link_text: (a.textContent||'').trim().slice(0,50), page_path: location.pathname};
+    if(h.indexOf('tel:') === 0) gtag('event', 'tel_click', p);
+    else if(h.indexOf('lin.ee') !== -1 || h.indexOf('line.me') !== -1) gtag('event', 'line_click', p);
+  });
 </script>
 <title>ラングラー（JK）のドアヒンジ・ボルトの錆を解消｜4ドア全交換【八王子・多摩】</title>
 <meta name="description" content="ジープ ラングラー アンリミテッド（JK）のドアヒンジまわりの錆がひどく、4ドアのヒンジ・受け・ネジと、フロントガラス枠まわりのボルトを新品に交換した事例。ドアを外して交換し、作業後に開閉と建て付けを確認しました。八王子・多摩のLABO。">

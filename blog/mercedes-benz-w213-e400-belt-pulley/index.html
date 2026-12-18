@@ -10,6 +10,14 @@
   function gtag(){dataLayer.push(arguments);}
   gtag('js', new Date());
   gtag('config', 'G-KLN8XT3KGH');
+  document.addEventListener('click', function(e){
+    var a = e.target.closest && e.target.closest('a[href]');
+    if(!a) return;
+    var h = a.getAttribute('href') || '';
+    var p = {link_url: h, link_text: (a.textContent||'').trim().slice(0,50), page_path: location.pathname};
+    if(h.indexOf('tel:') === 0) gtag('event', 'tel_click', p);
+    else if(h.indexOf('lin.ee') !== -1 || h.indexOf('line.me') !== -1) gtag('event', 'line_click', p);
+  });
 </script>
 <title>メルセデス・ベンツ E400 4MATIC（W213）｜エンジンがかからない原因を現場で診断・補機ベルト&プーリー交換【八王子】</title>
 <meta name="description" content="「エンジンがかからない」とご連絡を受け、八王子のLABOがお客様のもとへ出張点検。メルセデス・ベンツ E400 4MATIC（RBA-213071）の補機ベルト切断・プーリー破損を確認し、修理した事例です。W213でエンジン始動不良でお困りの方はご相談ください。">

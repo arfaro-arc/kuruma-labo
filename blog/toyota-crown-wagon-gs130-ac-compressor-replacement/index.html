@@ -10,6 +10,14 @@
   function gtag(){dataLayer.push(arguments);}
   gtag('js', new Date());
   gtag('config', 'G-KLN8XT3KGH');
+  document.addEventListener('click', function(e){
+    var a = e.target.closest && e.target.closest('a[href]');
+    if(!a) return;
+    var h = a.getAttribute('href') || '';
+    var p = {link_url: h, link_text: (a.textContent||'').trim().slice(0,50), page_path: location.pathname};
+    if(h.indexOf('tel:') === 0) gtag('event', 'tel_click', p);
+    else if(h.indexOf('lin.ee') !== -1 || h.indexOf('line.me') !== -1) gtag('event', 'line_click', p);
+  });
 </script>
 <title>クラウンワゴン（GS130）のエアコンが効かない｜コンプレッサー交換とガス充填【八王子・多摩】</title>
 <meta name="description" content="トヨタ クラウンワゴン（GS130）の「エアコンが効かない」修理事例。エアコンコンプレッサーを交換し、真空引きのうえでエアコンガスを充填。漏れを確認するための蛍光剤も入れて、冷えを取り戻しました。旧車のエアコン修理は八王子・多摩のLABOへ。">

@@ -10,6 +10,14 @@
   function gtag(){dataLayer.push(arguments);}
   gtag('js', new Date());
   gtag('config', 'G-KLN8XT3KGH');
+  document.addEventListener('click', function(e){
+    var a = e.target.closest && e.target.closest('a[href]');
+    if(!a) return;
+    var h = a.getAttribute('href') || '';
+    var p = {link_url: h, link_text: (a.textContent||'').trim().slice(0,50), page_path: location.pathname};
+    if(h.indexOf('tel:') === 0) gtag('event', 'tel_click', p);
+    else if(h.indexOf('lin.ee') !== -1 || h.indexOf('line.me') !== -1) gtag('event', 'line_click', p);
+  });
 </script>
 <title>株式会社LABO｜輸入車整備と故障診断に強い、八王子のメンテナンスピット</title>
 <meta name="description" content="八王子市のメンテナンスピット・株式会社LABO。国産車の車検・点検・オイル交換から、輸入車・アメ車の故障診断、警告灯・電装トラブル、スーパーカー整備まで対応。八王子・多摩・立川・日野など多摩地区、東京都全域・近県からご相談を承ります。診断料は当店で施工の場合、作業代へ充当。">

@@ -10,6 +10,14 @@
   function gtag(){dataLayer.push(arguments);}
   gtag('js', new Date());
   gtag('config', 'G-KLN8XT3KGH');
+  document.addEventListener('click', function(e){
+    var a = e.target.closest && e.target.closest('a[href]');
+    if(!a) return;
+    var h = a.getAttribute('href') || '';
+    var p = {link_url: h, link_text: (a.textContent||'').trim().slice(0,50), page_path: location.pathname};
+    if(h.indexOf('tel:') === 0) gtag('event', 'tel_click', p);
+    else if(h.indexOf('lin.ee') !== -1 || h.indexOf('line.me') !== -1) gtag('event', 'line_click', p);
+  });
 </script>
 <title>フェラーリ360モデナ｜エアバッグ警告灯が消えない原因を診断・修理【八王子・多摩】</title>
 <meta name="description" content="フェラーリ360モデナ（GH-F360）のエアバッグ（SRS）警告灯が消えないケースを診断。ステアリング脱着後の配線取り回し不良が原因でした。故障コード消去だけでは再点灯するケースと、根本原因を特定して修理した事例を八王子のLABOがご紹介します。">

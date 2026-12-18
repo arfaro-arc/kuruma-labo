@@ -10,6 +10,14 @@
   function gtag(){dataLayer.push(arguments);}
   gtag('js', new Date());
   gtag('config', 'G-KLN8XT3KGH');
+  document.addEventListener('click', function(e){
+    var a = e.target.closest && e.target.closest('a[href]');
+    if(!a) return;
+    var h = a.getAttribute('href') || '';
+    var p = {link_url: h, link_text: (a.textContent||'').trim().slice(0,50), page_path: location.pathname};
+    if(h.indexOf('tel:') === 0) gtag('event', 'tel_click', p);
+    else if(h.indexOf('lin.ee') !== -1 || h.indexOf('line.me') !== -1) gtag('event', 'line_click', p);
+  });
 </script>
 <title>ロールスロイス カリナン バッテリー上がり後の警告灯点灯｜電源系統フルメンテナンス事例｜八王子・多摩の輸入車整備 LABO</title>
 <meta name="description" content="八王子・多摩地区のメンテナンスピットLABOによるロールスロイス カリナン（ABA-689X／N74B68A）の修理事例。バッテリー上がり後の救援始動をきっかけに複数の警告灯が点灯。030E08・4822E2など電源管理系の故障コードを解析し、メイン・サブ・補機・エマージェンシーの各バッテリー交換から交換登録・KAFAS点検・最終確認まで一貫対応した記録です。">

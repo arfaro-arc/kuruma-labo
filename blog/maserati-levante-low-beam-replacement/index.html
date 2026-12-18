@@ -10,6 +10,14 @@
   function gtag(){dataLayer.push(arguments);}
   gtag('js', new Date());
   gtag('config', 'G-KLN8XT3KGH');
+  document.addEventListener('click', function(e){
+    var a = e.target.closest && e.target.closest('a[href]');
+    if(!a) return;
+    var h = a.getAttribute('href') || '';
+    var p = {link_url: h, link_text: (a.textContent||'').trim().slice(0,50), page_path: location.pathname};
+    if(h.indexOf('tel:') === 0) gtag('event', 'tel_click', p);
+    else if(h.indexOf('lin.ee') !== -1 || h.indexOf('line.me') !== -1) gtag('event', 'line_click', p);
+  });
 </script>
 <title>マセラティ レヴァンテ｜ヘッドライト ロービーム左右交換｜八王子の輸入車整備 LABO</title>
 <meta name="description" content="八王子市のメンテナンスピットLABOで、マセラティ レヴァンテのヘッドライト・ロービーム左右を交換しました。輸入車のライト交換や点灯不良、光量低下、左右の色違いなどもご相談ください。">

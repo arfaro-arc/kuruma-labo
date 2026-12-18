@@ -10,6 +10,14 @@
   function gtag(){dataLayer.push(arguments);}
   gtag('js', new Date());
   gtag('config', 'G-KLN8XT3KGH');
+  document.addEventListener('click', function(e){
+    var a = e.target.closest && e.target.closest('a[href]');
+    if(!a) return;
+    var h = a.getAttribute('href') || '';
+    var p = {link_url: h, link_text: (a.textContent||'').trim().slice(0,50), page_path: location.pathname};
+    if(h.indexOf('tel:') === 0) gtag('event', 'tel_click', p);
+    else if(h.indexOf('lin.ee') !== -1 || h.indexOf('line.me') !== -1) gtag('event', 'line_click', p);
+  });
 </script>
 <title>フェラーリ Dino 246 GT｜燃料ポンプ2基交換と車検整備事例｜八王子・多摩のクラシックカー整備 LABO</title>
 <meta name="description" content="八王子・多摩地区のメンテナンスピットLABOによるフェラーリ Dino 246 GTの整備事例。燃料ポンプ2基の交換に加え、車検点検と整備、パーキングブレーキワイヤーの調整まで対応した記録です。クラシックカーの車検・修理もご相談ください。">
