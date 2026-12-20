@@ -386,6 +386,27 @@ footer{padding:70px 0 42px}
   .hero-cta{order:6;margin-top:22px}
   .btn{padding:14px 22px;font-size:12px}
 }
+
+/* 施工事例（最新） */
+.cs-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+@media(max-width:960px){.cs-grid{grid-template-columns:1fr 1fr}}
+@media(max-width:560px){.cs-grid{grid-template-columns:1fr}}
+.cs{display:flex;flex-direction:column;background:var(--paper);border:1px solid var(--line);color:inherit;text-decoration:none;transition:box-shadow .5s,transform .5s}
+.cs:hover{box-shadow:0 28px 56px -26px rgba(28,26,22,.28);transform:translateY(-4px)}
+.cs-img{aspect-ratio:16/10;overflow:hidden;background:var(--soft)}
+.cs-img img{width:100%;height:100%;object-fit:cover;display:block}
+.cs-body{padding:20px 22px 24px}
+.cs-meta{font-family:var(--mono);font-size:10px;letter-spacing:.12em;color:var(--gold-d)}
+.cs h3{font-family:var(--mincho);font-size:16px;font-weight:600;line-height:1.7;letter-spacing:.04em;margin-top:10px}
+/* 相談の流れ・FAQ */
+.flow-cta{margin-top:34px;text-align:center}
+.faq{max-width:900px;border-top:1px solid var(--line)}
+.faq details{border-bottom:1px solid var(--line);background:var(--paper)}
+.faq summary{cursor:pointer;list-style:none;padding:20px 48px 20px 22px;position:relative;font-weight:700;font-size:14.5px;line-height:1.8}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";position:absolute;right:22px;top:50%;transform:translateY(-50%);color:var(--gold);font-size:20px;font-weight:400}
+.faq details[open] summary::after{content:"−"}
+.faq details p{padding:0 22px 22px;color:var(--grey);font-size:13.5px;line-height:2}
 </style>
 </head>
 <body>
@@ -405,8 +426,9 @@ footer{padding:70px 0 42px}
       <a href="#menu">整備メニュー</a>
       <a href="#price">料金</a>
       <a href="#shindan">診断力</a>
-      <a href="#gallery">実績</a>
       <a href="blog/">施工事例</a>
+      <a href="#flow">相談の流れ</a>
+      <a href="#faq">よくある質問</a>
       <a href="#access">アクセス</a>
       <a href="tel:0426963713" class="btn-nav">📞 042-696-3713</a>
       <a href="https://lin.ee/V9UHOEt" target="_blank" rel="noopener" class="btn-nav-line">LINEで相談する</a>
@@ -573,6 +595,46 @@ footer{padding:70px 0 42px}
   </div>
 </section>
 
+<!-- ============ 施工事例（最新） ============ -->
+<section class="sec" id="cases" style="padding-top:0">
+  <div class="wrap">
+    <div class="sec-head rv">
+      <div>
+        <p class="eyebrow">施工事例</p>
+        <h2 class="sec-title">最近の施工事例</h2>
+      </div>
+      <p class="sec-side">実際にお預かりした車の診断・整備の記録です。同じ車種・同じ症状でお困りの方は、そのままLINEでご相談ください。</p>
+    </div>
+    <div class="cs-grid rv">
+      <a href="blog/rolls-royce-cullinan-sos-call-battery-rear-air-damper/" class="cs">
+        <div class="cs-img"><img src="images/blog/rolls-royce-cullinan-front-labo.jpg" alt="ロールスロイス カリナン 八王子の輸入車メンテナンスピットLABO" loading="lazy"></div>
+        <div class="cs-body"><span class="cs-meta">2026.12.05｜スーパーカー・電装作業</span><h3>ロールスロイス カリナンのSOSコール予備バッテリー交換と後席エアコンダンパー修理</h3></div>
+      </a>
+      <a href="blog/range-rover-vogue-water-leak-optical-network-repair/" class="cs">
+        <div class="cs-img"><img src="images/blog/range-rover-vogue-side.jpg" alt="レンジローバー ヴォーグ L405 八王子の輸入車メンテナンスピットLABO" loading="lazy"></div>
+        <div class="cs-body"><span class="cs-meta">2026.12.05｜輸入車・電装診断</span><h3>レンジローバー ヴォーグの雨漏りで光通信が全滅｜原因はサンルーフのドレン</h3></div>
+      </a>
+      <a href="blog/lexus-lm-battery-replacement/" class="cs">
+        <div class="cs-img"><img src="images/blog/lexus-lm-front.jpg" alt="レクサス LM 八王子のメンテナンスピットLABO" loading="lazy"></div>
+        <div class="cs-body"><span class="cs-meta">2026.12.05｜国産車・電装メンテナンス</span><h3>レクサス LMのバッテリー交換｜故障コードの消去・動作確認まで</h3></div>
+      </a>
+      <a href="blog/jeep-wrangler-jk-door-hinge-rust-replacement/" class="cs">
+        <div class="cs-img"><img src="images/blog/jeep-wrangler-jk-side.jpg" alt="ジープ ラングラー アンリミテッド JK 八王子のメンテナンスピットLABO" loading="lazy"></div>
+        <div class="cs-body"><span class="cs-meta">2026.12.05｜アメ車・錆対策</span><h3>ラングラー（JK）のドアヒンジ・ボルトの錆を解消｜4ドア全交換</h3></div>
+      </a>
+      <a href="blog/toyota-land-cruiser-prado-150-radiator-replacement/" class="cs">
+        <div class="cs-img"><img src="images/blog/toyota-prado-150-side.jpg" alt="トヨタ ランドクルーザープラド 150系 八王子のメンテナンスピットLABO" loading="lazy"></div>
+        <div class="cs-body"><span class="cs-meta">2026.12.05｜国産車・冷却系メンテナンス</span><h3>ランドクルーザープラド（150系）のラジエーター交換｜ホース・冷却水も一緒に</h3></div>
+      </a>
+      <a href="blog/toyota-voxy-90-front-camera-monitor-install/" class="cs">
+        <div class="cs-img"><img src="images/blog/toyota-voxy-90-front.jpg" alt="トヨタ ヴォクシー 90系 八王子のメンテナンスピットLABO" loading="lazy"></div>
+        <div class="cs-body"><span class="cs-meta">2026.12.05｜国産車・電装取り付け</span><h3>ヴォクシー（90系）にフロントカメラと5インチモニターを取り付け</h3></div>
+      </a>
+    </div>
+    <p class="gal-note rv"><a href="blog/">▶ 施工事例をすべて見る（21件）</a></p>
+  </div>
+</section>
+
 <!-- ============ 実績ギャラリー ============ -->
 <section class="sec" id="gallery">
   <div class="wrap">
@@ -598,6 +660,45 @@ footer{padding:70px 0 42px}
       <div class="g"><img src="images/g-tanto.jpg" alt="ダイハツ タント" loading="lazy"><span>Daihatsu Tanto</span></div>
     </div>
     <p class="gal-note rv"><a href="blog/">▶ 診断・整備の詳しい事例を読む（施工事例ブログ）</a>　｜　スーパーカー・高級車の事例は <a href="https://www.instagram.com/kuruma_labo_inc" target="_blank" rel="noopener">Instagram @kuruma_labo_inc</a> でも発信中。</p>
+  </div>
+</section>
+
+<!-- ============ LINE相談の流れ ============ -->
+<section class="sec" id="flow">
+  <div class="wrap">
+    <div class="sec-head rv">
+      <div>
+        <p class="eyebrow">ご相談の流れ</p>
+        <h2 class="sec-title">写真を送るだけで、<br>相談できます。</h2>
+      </div>
+      <p class="sec-side">「何て説明したらいいか分からない」という方も大丈夫です。警告灯やメーターの写真があれば、症状の見当がつきやすくなります。</p>
+    </div>
+    <div class="menu-grid rv">
+      <div class="mn"><span class="no">STEP 01</span><h3>LINEで送る</h3><p>車種と、気になる症状を一言。警告灯・メーター・気になる箇所の写真や動画があれば一緒にお送りください。</p></div>
+      <div class="mn"><span class="no">STEP 02</span><h3>内容を確認してご連絡</h3><p>一般整備は料金の目安を、原因の特定が必要な症状は診断の進め方をご案内します。</p></div>
+      <div class="mn"><span class="no">STEP 03</span><h3>ご来店・作業</h3><p>ご来店日を決めて、お車をお預かりします。追加作業が必要な場合も、確認なく進めることはありません。</p></div>
+    </div>
+    <div class="flow-cta rv"><a href="https://lin.ee/V9UHOEt" target="_blank" rel="noopener" class="btn btn-line">LINEで写真を送って相談する <i>→</i></a></div>
+  </div>
+</section>
+
+<!-- ============ よくある質問 ============ -->
+<section class="sec" id="faq" style="padding-top:0">
+  <div class="wrap">
+    <div class="sec-head rv">
+      <div>
+        <p class="eyebrow">よくある質問</p>
+        <h2 class="sec-title">よくある質問</h2>
+      </div>
+    </div>
+    <div class="faq rv">
+      <details><summary>国産車や軽自動車も診てもらえますか？</summary><p>はい。トヨタ・日産・ホンダ・スズキ・ダイハツなど全メーカー、軽自動車から商用車まで対応しています。</p></details>
+      <details><summary>診断料はいくらですか？</summary><p>初期診断・故障コード確認は、国産車¥5,500〜、輸入車¥11,000〜（税込）が目安です。当店で修理・整備までご依頼いただいた場合、診断料は作業代の一部として充当します。</p></details>
+      <details><summary>見積り以上の作業を勝手にされませんか？</summary><p>追加作業が必要になった場合も、確認なく進めることはありません。原因・作業内容・費用をご説明し、ご納得いただいてから作業します。</p></details>
+      <details><summary>部品の持ち込みはできますか？</summary><p>ご相談ください。持ち込み部品での施工は、原則として診断料は別途となります。</p></details>
+      <details><summary>他店やディーラーで原因が分からなかった症状でも大丈夫ですか？</summary><p>はい、ご相談ください。診断機による全システムスキャンとライブデータ解析で原因を絞り込み、必要な整備をご提案します。</p></details>
+      <details><summary>対応エリアはどこですか？</summary><p>八王子を拠点に、東京・多摩・神奈川エリアからのご相談を承っています。</p></details>
+    </div>
   </div>
 </section>
 
